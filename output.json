@@ -1,0 +1,78 @@
+{
+    "version": "5.2.1",
+    "flags": {},
+    "shapes": [
+        {
+            "label": "teaching",
+            "points": [
+                [
+                    548.9415283203125,
+                    134.08432006835938
+                ],
+                [
+                    653.6632690429688,
+                    257.78265380859375
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "reading",
+            "points": [
+                [
+                    71.29759216308594,
+                    246.8876953125
+                ],
+                [
+                    219.29031372070312,
+                    412.05181884765625
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "listening",
+            "points": [
+                [
+                    499.4895324707031,
+                    407.24676513671875
+                ],
+                [
+                    644.608154296875,
+                    508.55377197265625
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {}
+        },
+        {
+            "label": "reading",
+            "points": [
+                [
+                    215.8744659423828,
+                    274.6127014160156
+                ],
+                [
+                    420.90411376953125,
+                    450.1505432128906
+                ]
+            ],
+            "group_id": null,
+            "description": "",
+            "shape_type": "rectangle",
+            "flags": {}
+        }
+    ],
+    "imagePath": "output_image.jpg",
+    "imageData": "",
+    "imageHeight": 0,
+    "imageWidth": 0
+}
